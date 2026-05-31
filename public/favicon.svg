@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">غدیر</title>
+  <desc id="desc">A manuscript-style favicon for the Ghadir sermon project.</desc>
+  <defs>
+    <linearGradient id="ink" x1="10" x2="54" y1="5" y2="59" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#253d2d"/>
+      <stop offset="1" stop-color="#10251a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="17" x2="47" y1="12" y2="51" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4df9c"/>
+      <stop offset=".58" stop-color="#c59b3d"/>
+      <stop offset="1" stop-color="#98712a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="14" fill="url(#ink)"/>
+  <path fill="#f7eed0" fill-opacity=".12" d="M14 15c8-4 17-6 27-4 4 .8 7 2 10 4v34c-5 3-11 5-19 5-7.5 0-13.5-1.7-18-5V15Z"/>
+  <path fill="none" stroke="#d8c58a" stroke-linecap="round" stroke-opacity=".55" stroke-width="2.6" d="M16 19h32M16 45h32"/>
+  <path fill="none" stroke="#d8c58a" stroke-linecap="round" stroke-opacity=".25" stroke-width="1.8" d="M20 24h24M20 50h24"/>
+
+  <circle cx="32" cy="32" r="21" fill="none" stroke="url(#gold)" stroke-width="3.6"/>
+  <text
+    x="32"
+    y="39"
+    direction="rtl"
+    dominant-baseline="middle"
+    fill="#f8e7ae"
+    font-family="Amiri, 'Times New Roman', serif"
+    font-size="23"
+    font-weight="700"
+    text-anchor="middle"
+  >غدیر</text>
+</svg>
